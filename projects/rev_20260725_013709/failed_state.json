@@ -1,0 +1,68 @@
+{
+  "success": false,
+  "topic": "Tarihteki En Büyük 3 Hazine ve Hâlâ Bulunamamasının Nedeni",
+  "error": "PermissionError: [WinError 32] Dosya başka bir işlem tarafından kullanıldığından bu işlem dosyaya erişemiyor: 'shorts_rawTEMP_MPY_wvf_snd.mp4'\nTraceback (most recent call last):\n  File \"C:\\Users\\hsmbg\\Desktop\\rraiv3\\app\\pipeline.py\", line 109, in run_single_pipeline\n    video_path = video_olustur(\n                 ^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\Desktop\\rraiv3\\app\\video.py\", line 91, in video_olustur\n    video.write_videofile(\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\decorator\\__init__.py\", line 247, in fun\n    return caller(func, *(extras + args), **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\moviepy\\decorators.py\", line 53, in requires_duration\n    return func(clip, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\decorator\\__init__.py\", line 247, in fun\n    return caller(func, *(extras + args), **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\moviepy\\decorators.py\", line 153, in wrapper\n    return func(clip, *new_args, **new_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\decorator\\__init__.py\", line 247, in fun\n    return caller(func, *(extras + args), **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\moviepy\\decorators.py\", line 24, in convert_masks_to_RGB\n    return func(clip, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\decorator\\__init__.py\", line 247, in fun\n    return caller(func, *(extras + args), **kw)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\moviepy\\decorators.py\", line 102, in wrapper\n    return func(*new_args, **new_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\hsmbg\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\moviepy\\video\\VideoClip.py\", line 411, in write_videofile\n    os.remove(audiofile)\nPermissionError: [WinError 32] Dosya başka bir işlem tarafından kullanıldığından bu işlem dosyaya erişemiyor: 'shorts_rawTEMP_MPY_wvf_snd.mp4'\n",
+  "project": "C:\\Users\\hsmbg\\Desktop\\rraiv3\\projects\\rev_20260725_013709",
+  "research": "Tarihteki En Büyük 3 Hazine ve Hâlâ Bulunamamasının Nedeni hakkında bilinmesi gerekenler: Bu konu oldukça ilgi çekici ve gizemli. İnsanlar yüzyıllardır bunu merak ediyor.",
+  "story": "Bir zamanlar, uzak diyarlarda yaşayan bir kaşif vardı. Her gün yeni bir maceraya atılıyor, bilinmeyenleri keşfediyordu. Bir gün, hiç kimsenin gitmediği bir mağara buldu. İçeri girdiğinde, hayal bile edemeyeceği şeylerle karşılaştı. Bu keşif, onun hayatını tamamen değiştirdi.",
+  "character": {
+    "name": "Kaşif",
+    "age": 28,
+    "appearance": "Genç, cesur, maceracı",
+    "style_prompt": "young adventurer, detailed face, cinematic lighting, 8k"
+  },
+  "parts": [
+    "Bir zamanlar, uzak diyarlarda yaşayan bir kaşif vardı.",
+    "Her gün yeni bir maceraya atılıyor, bilinmeyenleri keşfediyordu.",
+    "Bir gün, hiç kimsenin gitmediği bir mağara buldu.",
+    "İçeri girdiğinde, hayal bile edemeyeceği şeylerle karşılaştı.",
+    "Bu keşif, onun hayatını tamamen değiştirdi."
+  ],
+  "storyboard": [
+    {
+      "scene_no": 1,
+      "description": "Bir zamanlar, uzak diyarlarda yaşayan bir kaşif vardı.",
+      "mood": "epic",
+      "camera": "wide shot"
+    },
+    {
+      "scene_no": 2,
+      "description": "Her gün yeni bir maceraya atılıyor, bilinmeyenleri keşfediyordu.",
+      "mood": "mysterious",
+      "camera": "medium shot"
+    },
+    {
+      "scene_no": 3,
+      "description": "Bir gün, hiç kimsenin gitmediği bir mağara buldu.",
+      "mood": "dramatic",
+      "camera": "close-up"
+    },
+    {
+      "scene_no": 4,
+      "description": "İçeri girdiğinde, hayal bile edemeyeceği şeylerle karşılaştı.",
+      "mood": "shocking",
+      "camera": "overhead"
+    },
+    {
+      "scene_no": 5,
+      "description": "Bu keşif, onun hayatını tamamen değiştirdi.",
+      "mood": "inspiring",
+      "camera": "tracking"
+    }
+  ],
+  "prompts": [
+    "young adventurer, detailed face, cinematic lighting, 8k, epic atmosphere, wide shot, cinematic composition, dramatic lighting, 8k uhd, highly detailed, scene: Bir zamanlar, uzak diyarlarda yaşayan bir kaşif vardı.",
+    "young adventurer, detailed face, cinematic lighting, 8k, mysterious atmosphere, medium shot, cinematic composition, dramatic lighting, 8k uhd, highly detailed, scene: Her gün yeni bir maceraya atılıyor, bilinmeyenleri keşfediyordu.",
+    "young adventurer, detailed face, cinematic lighting, 8k, dramatic atmosphere, close-up, cinematic composition, dramatic lighting, 8k uhd, highly detailed, scene: Bir gün, hiç kimsenin gitmediği bir mağara buldu.",
+    "young adventurer, detailed face, cinematic lighting, 8k, shocking atmosphere, overhead, cinematic composition, dramatic lighting, 8k uhd, highly detailed, scene: İçeri girdiğinde, hayal bile edemeyeceği şeylerle karşılaştı.",
+    "young adventurer, detailed face, cinematic lighting, 8k, inspiring atmosphere, tracking, cinematic composition, dramatic lighting, 8k uhd, highly detailed, scene: Bu keşif, onun hayatını tamamen değiştirdi."
+  ],
+  "image_paths": [
+    "C:\\Users\\hsmbg\\Desktop\\rraiv3\\projects\\rev_20260725_013709\\images\\scene_001.png",
+    "C:\\Users\\hsmbg\\Desktop\\rraiv3\\projects\\rev_20260725_013709\\images\\scene_002.png",
+    "C:\\Users\\hsmbg\\Desktop\\rraiv3\\projects\\rev_20260725_013709\\images\\scene_003.png",
+    "C:\\Users\\hsmbg\\Desktop\\rraiv3\\projects\\rev_20260725_013709\\images\\scene_004.png",
+    "C:\\Users\\hsmbg\\Desktop\\rraiv3\\projects\\rev_20260725_013709\\images\\scene_005.png"
+  ],
+  "audio_path": "C:\\Users\\hsmbg\\Desktop\\rraiv3\\projects\\rev_20260725_013709\\audio\\narration.mp3"
+}
